@@ -1,29 +1,17 @@
 # Hi, I'm Kamela Horani 👋
 
-## About Me
+Computer Science & Mathematics Student @ Technion
 
-Computer Science and Mathematics student at the Technion – Israel Institute of Technology.
+### Technologies
+Java • C • C++ • Python • Linux • Bash • SQL • Git
 
-Interested in:
+### Interests
+Software Engineering • Backend Development • Computer Systems • Concurrent Programming
 
-- Software Engineering
-- Backend Development
-- Data Structures & Algorithms
-- Computer Systems
-- Problem Solving
+### Featured Projects
 
-## Technical Skills
+🔹 **Concurrent Set Game**  
+Multi-threaded Java application implementing synchronization, threads, semaphores, and concurrent game logic.
 
-### Programming Languages
-- Java
-- C
-- C++
-- Python
-- Assembly
-
-### Technologies & Tools
-- Git
-- GitHub
-- Linux
-- Bash
-- SQL
+🔹 **Kanban Management System**  
+Team project focused on backend development and object-oriented design using C# and .NET.
