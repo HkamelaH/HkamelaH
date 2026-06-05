@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Kamela Horani 👋
 
-<!--
-**HkamelaH/HkamelaH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Computer Science and Mathematics student at the Technion – Israel Institute of Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in:
+
+- Software Engineering
+- Backend Development
+- Data Structures & Algorithms
+- Computer Systems
+- Problem Solving
+
+## Technical Skills
+
+### Programming Languages
+- Java
+- C
+- C++
+- Python
+- Assembly
+
+### Technologies & Tools
+- Git
+- GitHub
+- Linux
+- Bash
+- SQL
